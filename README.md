@@ -1,4 +1,4 @@
-# Nusantara Culinary Catalog
+﻿# Nusantara Culinary Catalog
 
 A native Android catalog application built with Kotlin and XML. It showcases eight Indonesian dishes and demonstrates Activity-based splash screens, Fragment navigation, RecyclerView, and ViewBinding.
 
@@ -44,17 +44,17 @@ Screenshots are from the original coursework emulator session, cropped to the de
 
 ```text
 app/src/main/
-├── AndroidManifest.xml
-├── java/com/example/katalogkuliner/
-│   ├── activity/    # Splash and main activity
-│   ├── adapter/     # RecyclerView adapter
-│   ├── fragment/    # Home, detail and profile screens
-│   └── model/       # Menu data and item model
-└── res/
-    ├── drawable/    # Local vector illustrations
-    ├── layout/      # XML screens and item layout
-    ├── menu/        # Bottom navigation
-    └── values/      # Strings, colors and themes
+â”œâ”€â”€ AndroidManifest.xml
+â”œâ”€â”€ java/com/example/katalogkuliner/
+â”‚   â”œâ”€â”€ activity/    # Splash and main activity
+â”‚   â”œâ”€â”€ adapter/     # RecyclerView adapter
+â”‚   â”œâ”€â”€ fragment/    # Home, detail and profile screens
+â”‚   â””â”€â”€ model/       # Menu data and item model
+â””â”€â”€ res/
+    â”œâ”€â”€ drawable/    # Local vector illustrations
+    â”œâ”€â”€ layout/      # XML screens and item layout
+    â”œâ”€â”€ menu/        # Bottom navigation
+    â””â”€â”€ values/      # Strings, colors and themes
 ```
 
 ## Run locally
@@ -62,14 +62,14 @@ app/src/main/
 1. Clone or download the repository and open its root folder in Android Studio.
 2. Install Android SDK Platform 35 and SDK Build Tools 34.0.0 if requested.
 3. Select a compatible Gradle JVM (17 or 21).
-4. The original source archive lacks the Gradle wrapper executable scripts and JAR. Generate them using a trusted local Gradle 8.9 installation: `gradle wrapper --gradle-version 8.9`. On Windows, `setup-wrapper.ps1` can find an already downloaded Gradle 8.9 distribution and generate the wrapper.
+4. Sync the project using the included Gradle 8.9 Wrapper.
 5. Sync the Gradle project, select an emulator or Android device (API 23 or higher), and run `app`.
 
-Once the wrapper is generated, build using `./gradlew assembleDebug` (macOS/Linux) or `gradlew.bat assembleDebug` (Windows).
+Build using `./gradlew assembleDebug` (macOS/Linux) or `gradlew.bat assembleDebug` (Windows).
 
 ## Testing and limitations
 
-The original coursework app was successfully built and run on a Pixel API 36 emulator. Splash, home list, detail, system Back, profile and grid screens were observed during the session. The public package is reconstructed from the original source archive, with demo identity resources; it has not been rebuilt in this environment. Gradle wrapper generation still requires a trusted Gradle installation.
+The original coursework app was successfully built and run on a Pixel API 36 emulator. Splash, home list, detail, system Back, profile and grid screens were observed during the session. The public package is reconstructed from the original source archive, with demo identity resources; it has not been rebuilt in this environment. The Gradle 8.9 Wrapper is included.
 
 ## What I practiced
 
@@ -78,3 +78,4 @@ Activity lifecycle, delayed execution, explicit Intents, fragment transactions, 
 ## Author
 
 GitHub: [fauzan-m333](https://github.com/fauzan-m333)
+
