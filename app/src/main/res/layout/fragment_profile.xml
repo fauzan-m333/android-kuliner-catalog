@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:padding="24dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile_heading" android:textSize="26sp" android:textColor="@color/text_dark" android:gravity="center" android:textStyle="bold"/>
+    <ImageView android:id="@+id/profile_image" android:layout_width="144dp" android:layout_height="144dp" android:src="@drawable/ic_profile" android:layout_marginTop="28dp" android:contentDescription="@string/profile_photo" android:scaleType="centerCrop"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile_name" android:textSize="18sp" android:textColor="@color/text_dark" android:gravity="center" android:textStyle="bold" android:layout_marginTop="20dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile_nim" android:textSize="16sp" android:textColor="@color/text_dark" android:gravity="center" android:layout_marginTop="8dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile_class" android:textSize="16sp" android:textColor="@color/text_dark" android:gravity="center" android:layout_marginTop="8dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile_note" android:textSize="14sp" android:textColor="@color/text_dark" android:gravity="center" android:layout_marginTop="24dp"/>
+</LinearLayout>
